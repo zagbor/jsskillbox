@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Completed Projects</title>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;700&family=Yeseva+One&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main class="container">
+    <div class="content-wrapper">
+        <h1 class="main-title">Completed <br> <span class="gold-text">Projects</span></h1>
+        
+        <p class="description">
+            Only a small part of the work performed by our company is presented on the site. For 14 years on in the construction market we have made happy more than 1000 families
+        </p>
+
+        <div class="info-grid">
+            <div class="info-item">
+                <h3 class="info-heading">City:</h3>
+                <span class="info-value" id="city">Rostov-on-Don<br>LCD admiral</span>
+            </div>
+            <div class="info-item">
+                <h3 class="info-heading">Apartment area:</h3>
+                <span class="info-value" id="area">81 m2</span>
+            </div>
+            <div class="info-item">
+                <h3 class="info-heading">Repair time:</h3>
+                <span class="info-value" id="time">3.5 months</span>
+            </div>
+            <div class="info-item">
+                <h3 class="info-heading">Repair Cost:</h3>
+                <span class="info-value" id="cost">Upon request</span>
+            </div>
+        </div>
+
+        <div class="nav-controls">
+            <button class="arrow-btn" id="prev">
+                <svg width="42" height="14" viewBox="0 0 42 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M41 7H1M1 7L7 1M1 7L7 13" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </button>
+            
+            <div class="dots" id="dots"></div>
+
+            <button class="arrow-btn" id="next">
+                <svg width="42" height="14" viewBox="0 0 42 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M1 7H41M41 7L35 1M41 7L35 13" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </button>
+        </div>
+    </div>
+
+    <div class="media-wrapper">
+        <nav class="top-nav" id="links"></nav>
+        
+        <div class="image-container">
+            <img src="" alt="Interior" id="slider-image">
+        </div>
+    </div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

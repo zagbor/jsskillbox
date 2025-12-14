@@ -1,0 +1,156 @@
+:root {
+    --bg-color: #131313;
+    --gold-color: #E3B873;
+    --text-white: #FFFFFF;
+}
+
+body {
+    background-color: var(--bg-color);
+    font-family: 'Nunito Sans', sans-serif;
+    color: var(--text-white);
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    display: flex;
+    width: 100%;
+    max-width: 1200px;
+    padding: 0 20px;
+    gap: 50px;
+}
+
+/* --- Левая колонка --- */
+.content-wrapper {
+    flex: 0 0 40%;
+    padding-top: 40px;
+}
+
+.main-title {
+    font-family: 'Yeseva One', serif;
+    font-size: 27px;
+    text-transform: uppercase;
+    color: var(--gold-color);
+    margin-bottom: 30px;
+    line-height: 37px;
+}
+
+.description {
+    font-size: 14px;
+    line-height: 27px;
+    margin-bottom: 40px;
+    max-width: 400px;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    margin-bottom: 60px;
+}
+
+.info-heading {
+    font-size: 18px;
+    color: var(--gold-color);
+    font-family: 'Yeseva One', serif;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+/* АНИМАЦИЯ: Добавляем плавность для текста */
+.info-value {
+    font-size: 13px;
+    line-height: 21px;
+    display: block;
+    transition: opacity 0.4s ease-in-out;
+    opacity: 1;
+}
+
+/* Навигация */
+.nav-controls {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.arrow-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 5px; /* Чуть увеличим зону клика */
+    display: flex; /* Чтобы SVG центрировался */
+}
+.arrow-btn:hover {
+    opacity: 0.7;
+}
+
+.dots {
+    display: flex;
+    gap: 10px;
+}
+
+.dot {
+    width: 10px;
+    height: 10px;
+    background-color: rgba(255,255,255,0.3);
+    border-radius: 50%;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+.dot.active {
+    background-color: #fff;
+}
+
+/* --- Правая колонка --- */
+.media-wrapper {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.top-nav {
+    display: flex;
+    gap: 40px;
+    margin-bottom: 50px;
+    justify-content: flex-start;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: rgba(255,255,255,0.3);
+    font-family: 'Yeseva One', serif;
+    text-transform: uppercase;
+    cursor: pointer;
+    padding-bottom: 5px;
+    border-bottom: 1px solid transparent;
+    transition: color 0.3s;
+}
+.nav-link.active, .nav-link:hover {
+    color: var(--gold-color);
+    border-bottom: 1px solid var(--gold-color);
+}
+
+.image-container img {
+    width: 100%;
+    max-width: 700px;
+    height: auto;
+    display: block;
+    /* АНИМАЦИЯ: Плавность для картинки */
+    transition: opacity 0.4s ease-in-out;
+    opacity: 1;
+}
+
+/* Класс для скрытия элементов (используется в JS) */
+.fade-out {
+    opacity: 0;
+}
+
+/* Мобильная версия */
+@media (max-width: 900px) {
+    .container { flex-direction: column; }
+    .top-nav { display: none; }
+    .content-wrapper { padding-top: 20px; }
+}
